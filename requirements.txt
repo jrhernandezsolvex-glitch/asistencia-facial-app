@@ -1,5 +1,6 @@
 streamlit==1.37.1
 numpy==1.26.4
+pyarrow==21.0.0
 pandas==2.2.2
 insightface==0.7.3
 onnxruntime==1.18.1
